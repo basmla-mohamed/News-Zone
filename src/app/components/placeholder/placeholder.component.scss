@@ -1,0 +1,96 @@
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  background: #171717;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow:
+    0 12px 35px rgba(0, 0, 0, 0.35),
+    0 0 20px rgba(255, 255, 255, 0.015);
+  height: 100%;
+  transition: 0.4s;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 15px;
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.035),
+      transparent 45%,
+      rgba(255, 255, 255, 0.015)
+    );
+  }
+
+  .image {
+    height: 220px;
+    position: relative;
+    overflow: hidden;
+    background: #242424;
+
+    .icon {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: rgba(255, 255, 255, 0.16);
+      font-size: 40px;
+      z-index: 1;
+    }
+  }
+
+  .content {
+    padding: 22px;
+
+    .roww,
+    .roww2,
+    .roww3 {
+      height: 12px;
+      border-radius: 5px;
+      margin-bottom: 20px;
+      background: #303030;
+    }
+
+    .roww {
+      width: 115px;
+    }
+    .roww2 {
+      width: 150px;
+    }
+    .roww3 {
+      width: 190px;
+    }
+  }
+
+  .image,
+  .label,
+  .roww,
+  .roww2,
+  .roww3 {
+    position: relative;
+    overflow: hidden;
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      transform: translateX(-100%);
+      background: linear-gradient(
+        100deg,
+        transparent,
+        rgba(255, 255, 255, 0.07),
+        rgba(255, 255, 255, 0.16),
+        transparent
+      );
+      animation: shine 1s infinite;
+    }
+  }
+}
+
+@keyframes shine {
+  100% {
+    transform: translateX(100%);
+  }
+}

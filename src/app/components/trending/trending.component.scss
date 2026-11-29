@@ -1,0 +1,110 @@
+.trending {
+  padding: 70px 0;
+  background:
+    radial-gradient(ellipse at 15% 10%, rgba(255, 255, 255, 0.07), transparent 40%),
+    radial-gradient(ellipse at 90% 85%, rgba(150, 150, 150, 0.07), transparent 35%),
+    linear-gradient(135deg, #202020, #151515 55%, #101010);
+  color: #fff;
+
+  .header {
+    margin-bottom: 35px;
+
+    .first {
+      color: #aaa;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 3px;
+
+      i {
+        margin-right: 7px;
+        color: #fff;
+      }
+    }
+
+    h2 {
+      font-size: 4rem;
+      font-weight: 900;
+      margin: 12px 0;
+
+      span {
+        color: #888;
+        font-style: italic;
+      }
+    }
+
+    p {
+      color: #999;
+      font-size: 14px;
+      margin: 0;
+    }
+  }
+
+  .content {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+
+    &::before,
+    &::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 190px;
+      z-index: 10;
+    }
+
+    &::before {
+      left: 0;
+      background: linear-gradient(to right, #191919, transparent);
+    }
+
+    &::after {
+      right: 0;
+      background: linear-gradient(to left, #191919, transparent);
+    }
+
+    .box {
+      height: 100%;
+      display: flex;
+      gap: 25px;
+      width: max-content;
+      animation: trendingScroll 50s linear infinite;
+
+      &:hover {
+        animation-play-state: paused;
+      }
+      .cardd {
+        position: relative;
+        padding-top: 17px;
+        height: 100%;
+        width: 400px;
+        display: flex;
+        flex-direction: column;
+
+        .number {
+          position: absolute;
+          top: 0;
+          left: 15px;
+          background-color: #151515;
+          padding: 5px 10px;
+          border: 1px solid rgba(150, 150, 150, 0.2);
+          border-radius: 10px;
+          font-size: 12px;
+          box-shadow: rgba(150, 150, 150, 0.7);
+          z-index: 5;
+        }
+      }
+    }
+  }
+}
+
+@keyframes trendingScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}

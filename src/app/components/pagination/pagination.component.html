@@ -1,0 +1,29 @@
+<nav aria-label="Page navigation example">
+  <ul class="pagination">
+    <li
+      class="page-item"
+      [class.disabled]="currentPage() == 1"
+      (click)="newsService.previousPage()"
+    >
+      <a href="#latest" class="page-link">Previous</a>
+    </li>
+
+    @for (item of indicators(); track $index) {
+      <li
+        class="page-item"
+        [class.active]="item.isActive"
+        (click)="newsService.currentPage.set(item.page)"
+      >
+        <a href="#latest" class="page-link">{{ item.page }}</a>
+      </li>
+    }
+
+    <li
+      class="page-item"
+      [class.disabled]="currentPage() == indicators().length"
+      (click)="newsService.nextPage()"
+    >
+      <a href="#latest" class="page-link">Next</a>
+    </li>
+  </ul>
+</nav>

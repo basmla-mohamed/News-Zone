@@ -1,0 +1,54 @@
+<div id="news-list" class="mt-5">
+  <div class="row g-4">
+    @if (newsService.news.isLoading()) {
+      <div class="col-lg-4">
+        <app-placeholder></app-placeholder>
+      </div>
+      <div class="col-lg-4">
+        <app-placeholder></app-placeholder>
+      </div>
+      <div class="col-lg-4">
+        <app-placeholder></app-placeholder>
+      </div>
+      <div class="col-lg-4">
+        <app-placeholder></app-placeholder>
+      </div>
+      <div class="col-lg-4">
+        <app-placeholder></app-placeholder>
+      </div>
+      <div class="col-lg-4">
+        <app-placeholder></app-placeholder>
+      </div>
+      <div class="col-lg-4">
+        <app-placeholder></app-placeholder>
+      </div>
+      <div class="col-lg-4">
+        <app-placeholder></app-placeholder>
+      </div>
+      <div class="col-lg-4">
+        <app-placeholder></app-placeholder>
+      </div>
+      <div class="col-lg-4">
+        <app-placeholder></app-placeholder>
+      </div>
+      <div class="col-lg-4">
+        <app-placeholder></app-placeholder>
+      </div>
+      <div class="col-lg-4">
+        <app-placeholder></app-placeholder>
+      </div>
+    } @else {
+      @for (item of articles(); track $index) {
+        <div class="col-lg-4 col-md-6 mb-3">
+          <app-news-info [info]="item"></app-news-info>
+        </div>
+      } @empty {
+        <app-no-data></app-no-data>
+      }
+    }
+  </div>
+</div>
+
+@if (articles().length > 0) {
+  <app-pagination [totalPages]="totalPages()"></app-pagination>
+}

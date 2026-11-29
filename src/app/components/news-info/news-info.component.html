@@ -1,0 +1,44 @@
+<div class="item mb-3">
+  <div class="card">
+    <div class="image">
+      <img
+        [src]="info().urlToImage || 'assets/no.jpg'"
+        alt="News Image"
+        #img
+        (error)="img.src = 'assets/no.jpg'"
+      />
+      <span class="category">
+        @if (info().author) {
+          {{ info().author }}
+        } @else {
+          Unknown Author
+        }
+      </span>
+
+      <div class="layer"></div>
+    </div>
+
+    <div class="content">
+      <span class="mm"><i class="fa-regular fa-newspaper"></i> Trusted News</span>
+
+      <h3>{{ info().title | slice: 0 : 20 }}...</h3>
+
+      <p>{{ info().description | slice: 0 : 140 }}...</p>
+
+      <div class="date">
+        <i class="fa-regular fa-calendar-days"></i>
+
+        <span>{{ info().publishedAt | date: 'mediumDate' }}</span>
+
+        <span class="line"></span>
+      </div>
+
+      <div class="footer">
+        <a [href]="info().url" class="read-more">
+          Go Somewhere
+          <i class="fa-solid fa-arrow-right-long"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>

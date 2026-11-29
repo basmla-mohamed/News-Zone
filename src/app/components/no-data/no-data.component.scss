@@ -1,0 +1,107 @@
+.no-data {
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: auto;
+  border-radius: 20px;
+  text-align: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  background: radial-gradient(circle at center, #252525 0%, #191919 45%, #111 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+  overflow: hidden;
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+  }
+
+  &::before {
+    top: -100px;
+    left: -80px;
+  }
+
+  &::after {
+    bottom: -110px;
+    right: -80px;
+  }
+
+  .icon {
+    width: 100px;
+    margin: auto;
+    height: 100px;
+    border-radius: 30px;
+    background: linear-gradient(145deg, #303030, #1b1b1b);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin-bottom: 25px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.9);
+
+    i {
+      font-size: 40px;
+      color: #c5c5c5;
+      z-index: 2;
+    }
+  }
+
+  span {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    color: #999;
+    margin-bottom: 12px;
+  }
+
+  h2 {
+    color: #fff;
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 12px;
+  }
+
+  p {
+    max-width: 400px;
+    color: #929292;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+  }
+
+  .decoration {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    width: fit-content;
+    margin: auto;
+    margin-bottom: 25px;
+
+    span {
+      width: 45px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #777);
+    }
+
+    span:last-child {
+      transform: rotate(180deg);
+    }
+
+    i.circle {
+      color: #aaa;
+      font-size: 6px;
+      align-items: center;
+      display: flex;
+      margin-top: -14px;
+    }
+  }
+}

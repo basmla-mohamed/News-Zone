@@ -1,0 +1,35 @@
+<section class="trending">
+  <div class="container">
+    <div class="header">
+      <div>
+        <span class="first">
+          <i class="fa-solid fa-arrow-trend-up"></i>
+          WHAT'S HAPPENING
+        </span>
+        <h2>Trending <span>Now.</span></h2>
+        <p>The stories everyone is talking about.</p>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="box h-100">
+        @for (item of trendingNews().slice(0, 10); track $index) {
+          <div class="cardd h-100">
+            <span class="number"> 0{{ $index + 1 }} </span>
+
+            <app-news-info [info]="item"></app-news-info>
+          </div>
+        }
+
+        <!-- repeat loop -->
+        @for (item of trendingNews().slice(0, 10); track $index) {
+          <div class="cardd h-100">
+            <span class="number"> 0{{ $index + 1 }} </span>
+
+            <app-news-info [info]="item"></app-news-info>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</section>

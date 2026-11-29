@@ -1,0 +1,106 @@
+#latest {
+  position: relative;
+  overflow: hidden;
+  background: #17191c;
+
+  .header {
+    position: relative;
+    z-index: 2;
+    gap: 30px;
+    padding-bottom: 35px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .one {
+    width: fit-content;
+
+    .info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #929ba6;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      margin-bottom: 20px;
+
+      span {
+        width: 25px;
+        height: 2px;
+        background: #e0e5eb;
+        box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+      }
+    }
+
+    h1 {
+      color: #f5f6f8;
+      font-size: 5rem;
+      font-weight: 900;
+      letter-spacing: -3px;
+      line-height: 1;
+      margin-bottom: 20px;
+
+      span {
+        color: #929ba6;
+        font-style: italic;
+      }
+    }
+
+    p {
+      color: #9ca5af;
+      font-size: 14px;
+      letter-spacing: 0.5px;
+      margin: 0;
+    }
+  }
+
+  .two {
+    width: fit-content;
+
+    .box {
+      min-width: 200px;
+      padding: 22px 25px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 15px;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.025));
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.9);
+      transition: 0.5s;
+
+      &:hover {
+        transform: translateY(-5px);
+        border-color: rgba(255, 255, 255, 0.35);
+      }
+
+      .head {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #aeb7c2;
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: 1.8px;
+
+        i {
+          color: #f1f3f5;
+          font-size: 17px;
+        }
+      }
+
+      .body {
+        display: flex;
+        gap: 10px;
+        color: #fff;
+        font-size: 42px;
+        font-weight: 900;
+        line-height: 1;
+
+        span {
+          color: #89939e;
+          font-size: 10px;
+          font-weight: 500;
+          letter-spacing: 0.5px;
+        }
+      }
+    }
+  }
+}
